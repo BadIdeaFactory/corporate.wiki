@@ -1,0 +1,9 @@
+HERE IS HOW YOU USE GIT:
+
+```
+imagine a world of clones
+utensil utilities
+the struggle for commitment
+embrace the give and take
+and do not fear blame
+```
