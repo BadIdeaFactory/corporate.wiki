@@ -1,4 +1,4 @@
-Just a placeholder for now; this tome will include instructions and lessons learned by and for the Beastmaster.
+~Just a placeholder for now; this tome will include instructions and lessons learned by and for the Beastmaster.~
 
 In the unlikely event that a project is approved the Beastmaster should:
 
