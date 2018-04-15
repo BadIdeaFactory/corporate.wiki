@@ -1,8 +1,10 @@
 Welcome to the BIFFUD corporate wiki.
 
 ## About Our Company
+Bad Idea Factory can be described in many ways.  So many ways that we have [a wiki page to keep track of them](https://github.com/BadIdeaFactory/corporate/wiki/Company-Slogans).
 
-## Bylaws
+We have a slew of [Corporate Overlords](https://github.com/BadIdeaFactory/corporate/wiki/Overlord-Directory).
+
 Our bylaws are very special to us, and to you.  [You should read them](https://github.com/BadIdeaFactory/corporate/blob/master/documents/operating.md).
 
 ## Elected Positions
