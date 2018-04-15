@@ -1,1 +1,1 @@
-Lol wat joke
+Lets take this conversation to a side bar.
